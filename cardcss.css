@@ -1,0 +1,24 @@
+.card-container {
+display: flex;
+flex-direction: row;
+flex-wrap: wrap;
+justify-content: center;
+gap: 20px;
+}
+
+.card {
+    background-color: rgb(193, 147, 237);
+    border: 3px rgb(193, 147, 237) solid;
+    width: 120px;
+    border-radius: 10px;
+    transition: all 0.28s ease;
+}
+
+.card:hover {
+    background-color: rgb(101, 78, 120);
+    color: rgb(138, 111, 236);
+    border: 3px rgb(160, 82, 233) solid;
+    width: 140px;
+    transform: scale(1.05);
+}
+
